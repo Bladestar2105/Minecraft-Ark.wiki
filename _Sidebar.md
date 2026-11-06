@@ -1,0 +1,7 @@
+- [Start](Home)
+- [Installation](Installation)
+- [Welt herunterladen](World-Download)
+- [Spielen](Playing)
+- [Administration](Administration)
+- [Probleme lösen](Troubleshooting)
+- [Entwicklung](Development)
