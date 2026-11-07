@@ -2,7 +2,7 @@
 
 [Deutsch](Home-DE) · [Repository](https://github.com/Bladestar2105/Minecraft-Ark)
 
-A prepared survival adventure world with a separate creative world, Java/Bedrock crossplay and a local webinterface. Both web applications offer English and German; existing adventure content is mainly German. No client mod is required.
+A prepared survival adventure world with a separate creative world, Java/Bedrock crossplay and a local webinterface. The webinterface offers English and German; existing adventure content is mainly German. No client mod is required.
 
 1. Choose the [All-in-One package](All-in-One) or [source installation](Installation).
 2. Setup downloads the fixed [world snapshot](World-Download), verifies it and generates your own local secrets.
@@ -11,7 +11,7 @@ A prepared survival adventure world with a separate creative world, Java/Bedrock
 
 ## Accounts and optional features
 
-[Modules](Modules) explains the independent plugins. **ArkAccounts** provides accounts, shared server passwords, recovery, profiles and explicit OP administration login. Optional **ArkWardrobe** adds skins/signing; optional **ArkSupport** adds persistent support tickets. Account support resets remain available without either optional module.
+[Modules](Modules) explains the independent plugins. **ArkAccounts** provides accounts, shared server passwords, recovery, profiles and a shared login with current OP administration rights. Optional **ArkWardrobe** adds skins/signing; optional **ArkSupport** adds persistent support tickets. Account support resets remain available without either optional module.
 
 - [Player portal](Player-Portal) · [Account security and recovery](Account-Security)
 - [Skin editor](Skin-Editor) · [Wardrobe](Wardrobe) · [Signing setup](Skin-Signing)

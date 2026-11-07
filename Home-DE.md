@@ -2,7 +2,7 @@
 
 [English](Home) · [Repository](https://github.com/Bladestar2105/Minecraft-Ark)
 
-Eine vorbereitete Survival-Abenteuerwelt mit getrennter Kreativwelt, Java-/Bedrock-Crossplay und eigenem Webinterface. Beide Webanwendungen bieten Deutsch und Englisch; vorhandene Abenteuerinhalte sind überwiegend deutsch. Eine Client-Mod ist nicht erforderlich.
+Eine vorbereitete Survival-Abenteuerwelt mit getrennter Kreativwelt, Java-/Bedrock-Crossplay und eigenem Webinterface. Das Webinterface bietet Deutsch und Englisch; vorhandene Abenteuerinhalte sind überwiegend deutsch. Eine Client-Mod ist nicht erforderlich.
 
 1. Wähle das [All-in-One-Paket](All-in-One-DE) oder die [Installation aus Quellcode](Installation-DE).
 2. Das Setup lädt den festen [Weltstand](World-Download-DE), prüft ihn und erzeugt eigene lokale Zugangsdaten.
@@ -11,7 +11,7 @@ Eine vorbereitete Survival-Abenteuerwelt mit getrennter Kreativwelt, Java-/Bedro
 
 ## Konten und optionale Funktionen
 
-[Module](Modules-DE) beschreibt die getrennten Plugins. **ArkAccounts** stellt Konten, gemeinsame Serverpasswörter, Wiederherstellung, Profile und die ausdrückliche OP-Anmeldung an der Verwaltung bereit. Optional ergänzt **ArkWardrobe** Skins und Signierung; **ArkSupport** ergänzt dauerhafte Support-Anfragen. Passwortzurücksetzungen durch die Verwaltung bleiben ohne beide optionalen Module verfügbar.
+[Module](Modules-DE) beschreibt die getrennten Plugins. **ArkAccounts** stellt Konten, gemeinsame Serverpasswörter, Wiederherstellung, Profile und eine gemeinsame Anmeldung mit aktuellen OP-Verwaltungsrechten bereit. Optional ergänzt **ArkWardrobe** Skins und Signierung; **ArkSupport** ergänzt dauerhafte Support-Anfragen. Passwortzurücksetzungen durch die Verwaltung bleiben ohne beide optionalen Module verfügbar.
 
 - [Spielerportal](Player-Portal-DE) · [Kontosicherheit und Wiederherstellung](Account-Security-DE)
 - [Skin-Editor](Skin-Editor-DE) · [Garderobe](Wardrobe-DE) · [Signierung einrichten](Skin-Signing-DE)
