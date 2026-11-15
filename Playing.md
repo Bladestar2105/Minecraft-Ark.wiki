@@ -9,7 +9,7 @@ console connection path has been independently tested.
 
 **The webinterface offers English and German; existing adventure text and quest names remain mainly German.** Portal/module command names remain English in both interface languages. Existing world/datapack identifiers below are kept as implemented. New players start at the protected harbor at
 **−479.5 / 114 / −346.5**. Survival covers 20,480 × 20,480 blocks. Items drop on
-death. No client mods or additional resource packs are required.
+death. No client mod is required. The dinosaur module needs its server resource packs.
 
 ## Atlas, villages and adventures
 
@@ -25,13 +25,11 @@ creatures; combat locations are farther away.
 
 ## Dinosaurs
 
-Twelve habitats contain 24 special sniffers/ravagers using vanilla models.
-**Torchflower seeds + use** tames an unowned animal and consumes one seed.
-**Sneak + use** switches your own animal between following and staying.
-Tamed ravagers do not attack players. Animals follow within the same world up to
-48 blocks and do not load distant chunks. With the ArkDinos riding update,
-**empty hand + use** mounts your own unoccupied pet; normal movement steers and
-sneak dismounts. See [Dino riding](Dino-Riding) for controls and limits.
+The current Dino module provides eight species through the server resource packs, with existing habitats and bounded natural encounters in loaded terrain. In configured dinosaur worlds, taming uses species-specific food and waiting periods; see [Dinosaurs, eggs and riding](Dino-Riding). Aim at the torso when interacting.
+
+With an empty main hand, **sneak + use** opens your adult pet's Follow, Stay, Free wander and riding-access menu. **Empty hand + use** mounts an eligible unoccupied adult; its owner can enable public riding. Use normal movement controls and sneak to dismount. Pteranodon can take off from water and follow an eligible flying owner; Mosasaurus remains wild and unrideable. Animals stay in their world and do not load distant chunks.
+
+The normal Creative inventory exposes eight dinosaur egg choices through replacement vanilla spawn-egg entries, without a command or client mod. Seven species have hatchable eggs; the Mosasaurus entry is a deep-water spawn tool. [Food, egg aliases, shell appearance and controls](Dino-Riding).
 
 ## Claims, quests and groups
 
@@ -40,14 +38,13 @@ claims. Manage your land with `/claimslist`, `/trust Name`, `/untrust Name`,
 `/trustlist` and `/abandonclaim`. Starting budget: 1,000 blocks, increasing by 100
 per active hour up to 10,000. Public structures have separate protection.
 
-`/quests list` shows ten quests. Example: `/quests take Werkzeugmacher`, then
-confirm with `Ja` (German for yes). Parties: `/party create Name`, `/party invite Name`,
-`/party accept`. Every member must accept the same quest individually. Creative
-actions do not count. Parties must be installed successfully for group commands.
+`/quests list` shows ten missions in prerequisite-compatible order; `/quests list 2` shows the next page. Use a mission's displayed name, for example `/quests take Werkzeugmacher`, then answer `Ja` or `Nein` in normal chat. Yellow means available and gray means currently unavailable. Selecting a locked mission explains its prerequisite before confirmation. Werkzeugmacher and Material fürs Lager are the two starting missions. [Full mission order and requirements](Missions).
+
+Parties use `/party create Name`, `/party invite Name` and `/party accept`. Each member must accept a shared mission individually. Mission progress pauses outside the configured Survival worlds, including the Creative world. Parties must be installed for group commands.
 
 `/trigger rang` shows adventure points. Quests, discoveries and first boss wins
 count once. German rank names are Neuankömmling, Kundschafter, Abenteurer, Veteran
-and ARK-Legende. Ranks do not grant combat-stat bonuses.
+and ARK-Legende. Ranks do not grant combat-stat bonuses. `/rangliste` and the spawn leaderboard show the current whitelist; whitelist changes appear without a restart. Hiding a removed whitelist entry does not erase its saved adventure points or player profile data.
 
 ## Creative world
 

@@ -14,15 +14,21 @@ Die Welt enthält 16 Dörfer mit 64 Häusern: neun mit normalen Plündererüberf
 
 ## Dinos
 
-Zwölf Habitate enthalten 24 besondere Sniffer/Ravager mit Vanilla-Modellen. **Fackelliliensamen + Benutzen** zähmt ein unbesessenes Tier und verbraucht einen Samen. **Schleichen + Benutzen** schaltet eigene Tiere zwischen Folgen/Bleiben um. Gezähmte Ravager greifen Spieler nicht an. Tiere folgen in derselben Welt bis 48 Blöcke und laden keine entfernten Chunks.
+Das aktuelle Dino-Modul bietet acht Arten über die Server-Ressourcenpakete, vorhandene Habitate und begrenzte natürliche Begegnungen in geladenem Gelände. In eingerichteten Dino-Welten gelten artspezifisches Futter und Wartezeiten; siehe [Dinos, Eier und Reiten](Dino-Riding-DE). Ziele beim Interagieren auf den Rumpf.
 
-Mit dem ArkDinos-Reitupdate steigt der Besitzer mit **leerer Haupthand + Benutzen** auf einen freien eigenen Dino. Normale Bewegung lenkt, Schleichen steigt ab. [Dino-Reitregeln und Grenzen](Dino-Riding-DE).
+**Schleichen + Benutzen** mit leerer Haupthand öffnet bei deinem erwachsenen Tier Folgen, Bleiben, Freilauf und die Reitfreigabe. **Leere Haupthand + Benutzen** steigt auf ein berechtigtes freies erwachsenes Tier; der Besitzer kann öffentliches Reiten erlauben. Normale Bewegung lenkt, Schleichen steigt ab. Pteranodon hebt auch aus Wasser ab und folgt einem berechtigten fliegenden Besitzer; Mosasaurus bleibt wild und unreitbar. Tiere bleiben in ihrer Welt und laden keine entfernten Chunks.
+
+Das normale Kreativinventar bietet acht Dino-Eier über ersetzte Vanilla-Spawn-Einträge, ohne Befehl oder Client-Mod. Sieben Arten besitzen ausbrütbare Eier; der Mosasaurus-Eintrag ist ein Spawn-Werkzeug für tiefes Wasser. [Futter, Ei-Zuordnung, Schalen und Steuerung](Dino-Riding-DE).
 
 ## Grundstücke, Missionen und Kreativ
 
 Wähle mit einer Goldschaufel gegenüberliegende Grundstücksecken; ein Stock zeigt vorhandene Grundstücke. Befehle: `/claimslist`, `/trust Name`, `/untrust Name`, `/trustlist`, `/abandonclaim`. Anfangs gibt es 1.000 Anspruchsblöcke, weitere 100 je aktiver Stunde bis 10.000. Öffentliche Bauten haben getrennten Schutz.
 
-`/quests list` zeigt zehn Missionen. Beispiel: `/quests take Werkzeugmacher`, danach mit `Ja` bestätigen. Gruppen: `/party create Name`, `/party invite Name`, `/party accept`. Jeder muss dieselbe Mission selbst annehmen. Kreativaktionen zählen nicht. `/trigger rang` zeigt die bestehenden Abenteuerpunkte des Welt-Datapacks; Ränge verleihen keine Kampfboni.
+`/quests list` zeigt zehn Missionen in einer Reihenfolge, in der Voraussetzungen zuerst stehen; `/quests list 2` zeigt die nächste Seite. Nutze den angezeigten Namen, etwa `/quests take Werkzeugmacher`, und antworte danach im normalen Chat mit `Ja` oder `Nein`. Gelb bedeutet verfügbar, Grau derzeit nicht verfügbar. Eine gesperrte Auswahl nennt ihre Voraussetzung vor der Bestätigung. Werkzeugmacher und Material fürs Lager sind die beiden Startmissionen. [Vollständige Reihenfolge und Voraussetzungen](Missions-DE).
+
+Gruppen: `/party create Name`, `/party invite Name`, `/party accept`. Jeder muss eine gemeinsame Mission vorher selbst annehmen. Missionsfortschritt pausiert außerhalb der eingerichteten Survival-Welten, auch in der Kreativwelt. Für Gruppenbefehle muss Parties installiert sein.
+
+`/trigger rang` zeigt Abenteuerpunkte; Ränge verleihen keine Kampfboni. `/rangliste` und die Anzeige am Spawn verwenden die aktuelle Whitelist. Änderungen erscheinen ohne Neustart. Das Ausblenden eines entfernten Whitelist-Eintrags löscht seine gespeicherten Abenteuerpunkte oder sein Spielerprofil nicht.
 
 Das Spawnportal führt zur getrennten flachen Kreativwelt und zurück. Inventar, Rüstung, Nebenhand, Endertruhe und Erfahrung bleiben in ihrer Weltgruppe. Fahrzeuge, Kreaturen und gedroppte Gegenstände nutzen die Portale nicht. Der Ankunftspavillon ist geschützt; außerhalb darf gebaut werden.
 

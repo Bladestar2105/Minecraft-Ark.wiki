@@ -24,9 +24,17 @@
 
 **Bedrock connection/control problems:** check Geyser/Floodgate, port 19132, firewall and client compatibility. Keep Java online verification enabled. Some consoles need a separate connection method; no public DNS/AdGuard service is bundled. Actual console movement, dialogs and skin visibility require device testing.
 
-**Bedrock sleeping/position problems:** the dependency pin is Geyser **2.12.1-b1295**, containing the upstream [sleeping teleport-loop fix](https://github.com/GeyserMC/Geyser/pull/6892) for Java 26.x. Existing servers must replace their older Geyser JAR with the verified build and restart; changing the download manifest alone does not update an installed server. Re-test entering and leaving a bed on the affected console after reconnecting. This update does not establish that every bed rendering issue is fixed.
+**Bedrock sleeping/position problems:** the dependency pin is Geyser **2.12.1-b1298**, containing the upstream [sleeping teleport-loop fix](https://github.com/GeyserMC/Geyser/pull/6892) for Java 26.x. Existing servers must replace their older Geyser JAR with the verified build and restart; changing the download manifest alone does not update an installed server. Re-test entering and leaving a bed on the affected console after reconnecting. This update does not establish that every bed rendering issue is fixed.
 
-**Bedrock cannot till soil or strip logs:** these actions use the client's **Use/Place** control with a hoe or axe, rather than Attack/Destroy. Test outside protected spawn/claims and record world, coordinates, tool, off-hand item and control used. Ordinary digging and tool use are different actions. Keep protection enabled; Java OP success does not prove a location is open to ordinary players. The upstream [26.3 hoe issue](https://github.com/GeyserMC/Geyser/issues/6753) remained open when this pin was prepared; the sleep fix does not claim to fix it.
+**Bedrock cannot till soil or strip logs:** these actions use the client's **Use/Place** control with a hoe or axe, rather than Attack/Destroy. Test outside protected spawn/claims and record world, coordinates, tool, off-hand item and control used. Ordinary digging and tool use are different actions. Keep protection enabled; Java OP success does not prove a location is open to ordinary players. Track the current status of the [upstream tool-use issue](https://github.com/GeyserMC/Geyser/issues/6753); the sleep fix does not claim to resolve it.
+
+**Dinosaur slides at a distance:** use the updated ArkDinos build with restored-tracker migration. Existing animals are retained; normal entity-tracking limits still apply. Do not remove or replace tamed animals as a repair.
+
+**Creative eggs missing or shells show old images:** accept the updated server pack and check Creative mode plus a configured dinosaur world. The eight entries replace rarely used vanilla spawn eggs. For old Bedrock shell textures, follow the targeted [pack-cache upgrade](Dino-Riding#upgrade-existing-egg-shell-packs); retain model inputs and other packs. Mosasaurus has no nest.
+
+**Mission gray or cannot be accepted:** use its displayed name rather than a list number and answer in normal chat. Read the required preceding mission; Gefährliche Expedition requires Nether-Vorstoß and Bossauftrag requires Gefährliche Expedition. [Order and both starting missions](Missions).
+
+**Ranking entry missing:** `/rangliste` and the spawn display use the current whitelist. Check the whitelist entry; hiding it does not erase saved points or profiles.
 
 **Panel 400/403 or cannot save:** check `PANEL_TRUSTED_HOSTS`, current server OP rights, UID-1000 access to `data`/`panel-state` and Docker socket group. DNS unavailable is expected without separate AdGuard. BlueMap rebuilds its cache from saved chunks; check render progress.
 

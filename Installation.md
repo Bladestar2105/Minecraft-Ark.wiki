@@ -6,9 +6,12 @@ Use Docker with Compose v2, Python 3.10+ and **JDK 25** for the source build. Pr
 
 ## Fresh source checkout
 
+This example builds the reviewed source revision containing the dinosaur, mission and ranking fixes. [All-in-One](All-in-One) describes the separate published binary release.
+
 ```sh
-git clone --branch app-2026-11-14 https://github.com/Bladestar2105/Minecraft-Ark.git
+git clone https://github.com/Bladestar2105/Minecraft-Ark.git
 cd Minecraft-Ark
+git checkout 89aa7eac826a5c0faccd30d33de55e4fe3d2a3a8
 # Set JAVA_HOME to JDK 25 if PATH uses another JDK.
 python3 scripts/build_plugins.py
 python3 scripts/setup.py
@@ -18,7 +21,7 @@ Do **not** create `.env`, `data`, `secrets` or `panel-state` before fresh setup.
 
 If you use a verified binary ZIP, skip the JDK/build step and follow [All-in-One](All-in-One). Setup never accepts the EULA or starts services.
 
-With the dinosaur module, provide a player-reachable address during setup: `python3 scripts/setup.py --portal-url https://mc.example.org/`. Java downloads the generated model pack through `/resources/dinos.zip`; `localhost` is suitable only for local tests. This requires the default `admin` profile. Without that profile, host the generated `data/plugins/BetterModel/build.zip` yourself and update `resource-pack` in `data/server.properties`. Java and Bedrock require their respective resource packs. The six models and flight controls are a prototype; visual acceptance on actual Java/Bedrock devices remains open.
+With the dinosaur module, provide a player-reachable address during setup: `python3 scripts/setup.py --portal-url https://mc.example.org/`. Java downloads the generated model pack through `/resources/dinos.zip`; `localhost` is suitable only for local tests. This requires the default `admin` profile. Without that profile, host the generated `data/plugins/BetterModel/build.zip` yourself and update `resource-pack` in `data/server.properties`. Java and Bedrock require their respective resource packs. The module provides eight species. Check Bedrock/console rendering and controls on the intended devices; [Dinosaurs and eggs](Dino-Riding) covers resource packs and limits.
 
 ## Review and start
 

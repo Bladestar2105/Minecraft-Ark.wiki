@@ -6,9 +6,12 @@ Für den Quellcodebau werden Docker mit Compose v2, Python 3.10+ und **JDK 25** 
 
 ## Neuer Quellcode-Checkout
 
+Das Beispiel baut den geprüften Quellstand mit den aktuellen Dino-, Missions- und Ranglistenkorrekturen. [All-in-One](All-in-One-DE) beschreibt den getrennten veröffentlichten Binärrelease.
+
 ```sh
-git clone --branch app-2026-11-14 https://github.com/Bladestar2105/Minecraft-Ark.git
+git clone https://github.com/Bladestar2105/Minecraft-Ark.git
 cd Minecraft-Ark
+git checkout 89aa7eac826a5c0faccd30d33de55e4fe3d2a3a8
 # JAVA_HOME auf JDK 25 setzen, falls PATH ein anderes JDK verwendet.
 python3 scripts/build_plugins.py
 python3 scripts/setup.py
@@ -18,7 +21,7 @@ Lege `.env`, `data`, `secrets` oder `panel-state` **nicht** vor dem neuen Setup 
 
 Bei einem geprüften Binär-ZIP entfällt der JDK-/Bauschritt; siehe [All-in-One](All-in-One-DE). Das Setup akzeptiert keine EULA und startet keine Dienste.
 
-Mit dem Dino-Modul gib beim Setup eine für Spieler erreichbare Adresse an: `python3 scripts/setup.py --portal-url https://mc.example.org/`. Java lädt das erzeugte Modellpaket über `/resources/dinos.zip`; `localhost` eignet sich nur für lokale Tests. Das voreingestellte Profil `admin` muss dafür laufen. Ohne dieses Profil musst du das erzeugte `data/plugins/BetterModel/build.zip` selbst bereitstellen und `resource-pack` in `data/server.properties` anpassen. Java und Bedrock verlangen das jeweilige Ressourcenpaket. Die sechs Modelle und Flugsteuerung sind ein Prototyp; die Sichtprüfung auf echten Java-/Bedrock-Geräten steht noch aus.
+Mit dem Dino-Modul gib beim Setup eine für Spieler erreichbare Adresse an: `python3 scripts/setup.py --portal-url https://mc.example.org/`. Java lädt das erzeugte Modellpaket über `/resources/dinos.zip`; `localhost` eignet sich nur für lokale Tests. Das voreingestellte Profil `admin` muss dafür laufen. Ohne dieses Profil musst du das erzeugte `data/plugins/BetterModel/build.zip` selbst bereitstellen und `resource-pack` in `data/server.properties` anpassen. Java und Bedrock verlangen das jeweilige Ressourcenpaket. Das Modul bietet acht Arten. Prüfe Darstellung und Steuerung auf den vorgesehenen Bedrock-/Konsolengeräten; [Dinos und Eier](Dino-Riding-DE) beschreibt Pakete und Grenzen.
 
 ## Prüfen und starten
 

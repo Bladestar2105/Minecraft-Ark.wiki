@@ -4,6 +4,7 @@
 - [World download](World-Download) · [DE](World-Download-DE)
 - [Modules](Modules) · [DE](Modules-DE)
 - [Playing](Playing) · [DE](Playing-DE)
+- [Missions](Missions) · [DE](Missions-DE)
 - [Dino riding](Dino-Riding) · [DE](Dino-Riding-DE)
 - [Administration](Administration) · [DE](Administration-DE)
 - [Player portal](Player-Portal) · [DE](Player-Portal-DE)

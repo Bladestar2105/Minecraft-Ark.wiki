@@ -2,11 +2,13 @@
 
 [English](All-in-One) · [Installation aus Quellcode](Installation-DE) · [Module](Modules-DE)
 
-Der stabile Anwendungsrelease [`app-2026-11-14`](https://github.com/Bladestar2105/Minecraft-Ark/releases/tag/app-2026-11-14) stellt `Minecraft-Ark-app-2026-11-14-all-in-one.zip` mit Docker-Stack, Webanwendungen, Setup-/Konfigurationsquellen und allen sieben geprüften Projekt-JARs bereit. Die große Welt, fremde Server-/Plugin-JARs, persönliche Konten und Geheimnisse sind nicht eingebettet. Lade das ZIP und `SHA256SUMS` aus demselben Anwendungsrelease.
+Der stabile Anwendungsrelease [`app-2026-11-14-2`](https://github.com/Bladestar2105/Minecraft-Ark/releases/tag/app-2026-11-14-2) stellt `Minecraft-Ark-app-2026-11-14-2-all-in-one.zip` mit Docker-Stack, Webanwendungen, Setup-/Konfigurationsquellen und allen sieben geprüften Projekt-JARs bereit. Die große Welt, die Serverlaufzeit, die übrigen Fremdplugins, persönliche Konten und Geheimnisse sind nicht eingebettet. Die geprüfte abgeleitete GeyserModelEngine-Bridge ist als mitgelieferte Abhängigkeit getrennt gekennzeichnet. Lade das ZIP und `SHA256SUMS` aus demselben Anwendungsrelease.
 
 Voraussetzungen auf dem Host: Docker mit Compose v2, Python 3.10+, ein Programm zum Entpacken und Internetzugang. **Das Binärpaket benötigt kein Host-JDK.** Java 25 läuft im Spielcontainer. Plane Platz für Weltarchiv, entpackte Welt, Kartenberechnung und private Backups ein; mindestens 8 GiB Host-RAM sind eine erste Empfehlung, keine Kapazitätszusage.
 
-Neu aus dem aktuellen Quellstand erzeugte Binärpakete enthalten zusätzlich die geprüfte, abgeleitete GeyserModelEngine-Bridge unter `runtime-dependencies/`. Sie ist getrennt von den sieben Projektplugins gekennzeichnet und wird vor der Installation auf ihre festgelegte Prüfsumme geprüft; dafür ist kein Host-JDK nötig. Original-URL, Prüfsummen, Quellpatch und Neubauprogramm bleiben enthalten. Bereits veröffentlichte Archive werden dadurch nicht verändert.
+Aus dem aktuellen Quellstand erzeugte Binärpakete enthalten die geprüften, abgeleiteten GeyserModelEngine- und Quests-Builds unter `runtime-dependencies/`, getrennt von den sieben Projektplugins. Setup prüft ihre festgelegten Hashes und benötigt dafür kein Host-JDK. Original-URLs, Prüfsummen, Lizenzen und Neubauprogramme bleiben enthalten. Bereits veröffentlichte Archive werden dadurch nicht verändert.
+
+Die neuen Korrekturen für Wasserflug, Kreativinventar-Eier, Entfernungsanimationen, Missionsanzeige und Whitelist-Rangliste gehören zum [geprüften Quellcode-Update](https://github.com/Bladestar2105/Minecraft-Ark/tree/89aa7eac826a5c0faccd30d33de55e4fe3d2a3a8). Das datierte Binärarchiv oben enthält diese späteren Änderungen nicht. Baue dafür diesen Quellstand nach [Installation](Installation-DE) oder verwende einen späteren Release, der die Korrekturen ausdrücklich enthält.
 
 ## Neues Setup
 

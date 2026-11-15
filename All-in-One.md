@@ -2,11 +2,13 @@
 
 [Deutsch](All-in-One-DE) · [Source installation](Installation) · [Modules](Modules)
 
-The stable application release [`app-2026-11-14`](https://github.com/Bladestar2105/Minecraft-Ark/releases/tag/app-2026-11-14) provides `Minecraft-Ark-app-2026-11-14-all-in-one.zip` with the Docker stack, web applications, setup/configuration sources and all seven verified project JARs. It does **not** embed the large world, third-party server/plugins, personal accounts or secrets. Download the ZIP and `SHA256SUMS` from that same application release.
+The stable application release [`app-2026-11-14-2`](https://github.com/Bladestar2105/Minecraft-Ark/releases/tag/app-2026-11-14-2) provides `Minecraft-Ark-app-2026-11-14-2-all-in-one.zip` with the Docker stack, web applications, setup/configuration sources and all seven verified project JARs. It does **not** embed the large world, server runtime, remaining third-party plugins, personal accounts or secrets. The reviewed derived GeyserModelEngine bridge is separately identified as a bundled dependency. Download the ZIP and `SHA256SUMS` from that same application release.
 
 Requirements on the host: Docker with Compose v2, Python 3.10+, an archive extractor and internet access. **No host JDK is required for the binary package.** Java 25 runs inside the game container. Allow space for the world archive, extracted world, map rendering and private backups; at least 8 GiB host RAM is a starting recommendation, not a capacity guarantee.
 
-New binary packages built from the current sources additionally include the verified derived GeyserModelEngine bridge under `runtime-dependencies/`, separate from the seven project plugins. Setup checks its pinned checksum before installation and needs no host JDK. The original URL, checksums, source patch and rebuild program remain included. Existing published archives are unchanged.
+Binary packages built from the current sources include the verified derived GeyserModelEngine and Quests builds under `runtime-dependencies/`, separate from the seven project plugins. Setup verifies their pinned hashes and needs no host JDK. Upstream URLs, checksums, licenses and rebuild programs remain included. Previously published archives are not changed by a source update.
+
+The new water-flight, Creative inventory egg, distance-animation, mission-display and whitelist-ranking fixes belong to the [reviewed source update](https://github.com/Bladestar2105/Minecraft-Ark/tree/89aa7eac826a5c0faccd30d33de55e4fe3d2a3a8). The dated binary archive above does not include these later changes. Build that source revision using [Installation](Installation), or use a later release that explicitly includes the fixes.
 
 ## Fresh setup
 
